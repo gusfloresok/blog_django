@@ -21,6 +21,8 @@ Entrar a la carpeta del proyecto:
 cd blog_django
 ```
 
+Requisito: Python 3.12 o superior (Django 6.1 no es compatible con versiones anteriores).
+
 Crear entorno virtual:
 
 ```

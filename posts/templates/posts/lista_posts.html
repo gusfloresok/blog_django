@@ -1,0 +1,14 @@
+{% extends 'posts/base.html' %}
+
+{% block title %}Posts{% endblock %}
+
+{% block content %}
+    <h1>Listado de posts</h1>
+    <ul>
+        {% for post in posts %}
+            <li>{{ post.titulo }} - {{ post.autor }}</li>
+        {% empty %}
+            <li>No hay posts todavía.</li>
+        {% endfor %}
+    </ul>
+{% endblock %}
